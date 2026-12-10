@@ -179,6 +179,7 @@ tests/autodiff/func-extension/apply-generic.slang,1,0,False,True,True,linux;maco
 tests/autodiff/func-extension/apply-overloaded.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/bwd-diff-basic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/bwd-diff-generic-ifloat.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/autodiff/func-extension/bwd-diff-invalid-generic-target.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/autodiff/func-extension/bwd-diff-myvector-complex.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/bwd-diff-overloaded.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/fwd-diff-basic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
@@ -187,6 +188,7 @@ tests/autodiff/func-extension/fwd-diff-forceinline.slang,1,0,False,True,True,lin
 tests/autodiff/func-extension/fwd-diff-generic-ifloat.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/fwd-diff-generic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/fwd-diff-internal-visibility-cross-module.slang,0,1,False,False,False,,,1
+tests/autodiff/func-extension/fwd-diff-invalid-generic-target.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/autodiff/func-extension/fwd-diff-myvector-complex.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/fwd-diff-no-derivative.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/autodiff/func-extension/fwd-diff-overloaded.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
@@ -194,6 +196,9 @@ tests/autodiff/func-extension/fwd-diff-private-visibility-generic.slang,0,1,Fals
 tests/autodiff/func-extension/fwd-diff-public-visibility-cross-module.slang,0,1,False,False,False,,,2
 tests/autodiff/func-extension/fwd-diff-unknown-target.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/autodiff/func-extension/fwd-diff-visibility-cross-module-helper.slang,0,0,True,False,False,,,0
+tests/autodiff/func-extension/generic-target-explicit.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/autodiff/func-extension/generic-target-inferred-vector.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/autodiff/func-extension/generic-target-inferred.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/member-method/apply-member-basic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/member-method/apply-member-custom-context.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/func-extension/member-method/apply-member-generic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
@@ -433,7 +438,7 @@ tests/autodiff/vector-dot-concrete-overload.slang,1,0,False,True,True,linux;maco
 tests/autodiff/vector-swizzle-jvp.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/autodiff/warn-on-prefer-recompute-side-effects.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/autodiff/warn-on-shared-memory-access.slang,2,0,False,True,True,linux;macos;windows,No render API,2
-tests/autodiff/was/warped-sampling-1d.slang,0,1,False,False,False,,,0
+tests/autodiff/was/warped-sampling-1d.slang,1,0,False,True,True,linux;windows,cuda;dx12;glsl;vk,4
 tests/bindings/array-of-struct-of-resource.hlsl,1,0,False,True,True,windows,No render API,1
 tests/bindings/binding-spv-storage-class.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/bindings/binding0.hlsl,1,0,False,True,True,windows,No render API,1
@@ -912,6 +917,7 @@ tests/bugs/gh-9918.slang,2,1,False,True,True,linux;macos;windows,No render API,3
 tests/bugs/gh-9931.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl;vk,4
 tests/bugs/gl-33-ext.slang,0,0,True,False,False,,,0
 tests/bugs/gl-33.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/bugs/global-var-nested-aggregate-initializer.slang,3,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,11
 tests/bugs/glsl-array-constructor-init.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/bugs/glsl-int-swizzle.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/bugs/glsl-layout-define.hlsl,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -1320,7 +1326,7 @@ tests/cooperative-matrix/fp8.slang,1,0,False,True,False,,,4
 tests/cooperative-matrix/hlsl-load-store-groupshared.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/cooperative-matrix/inout.slang,3,0,False,True,True,linux;macos;windows,No render API;cuda;vk,5
 tests/cooperative-matrix/int8-arith.slang,1,0,False,True,True,linux,cuda,1
-tests/cooperative-matrix/int8-saturating.slang,2,0,False,True,True,linux,No render API;cuda,2
+tests/cooperative-matrix/int8-saturating.slang,2,0,False,True,True,linux;windows,No render API;cuda,2
 tests/cooperative-matrix/int8.slang,1,0,False,True,True,linux,cuda,1
 tests/cooperative-matrix/layout-structuredbuffer-tensor.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/cooperative-matrix/layout-structuredbuffer.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -1361,7 +1367,7 @@ tests/cooperative-matrix/sub.slang,3,0,False,True,True,linux;macos;windows,No re
 tests/cooperative-matrix/subscript-in-func.slang,3,0,False,True,True,linux;macos;windows,No render API;cuda;vk,5
 tests/cooperative-matrix/subscript.slang,3,0,False,True,True,linux;macos;windows,No render API;cuda;vk,5
 tests/cooperative-matrix/transpose.slang,1,0,False,True,True,linux,vk,5
-tests/cooperative-matrix/uint8-saturating.slang,2,0,False,True,True,linux,No render API;cuda,2
+tests/cooperative-matrix/uint8-saturating.slang,2,0,False,True,True,linux;windows,No render API;cuda,2
 tests/cooperative-matrix/uint8.slang,1,0,False,True,True,linux,cuda,1
 tests/cooperative-matrix/unary_neg.slang,3,0,False,True,True,linux;macos;windows,No render API;cuda;vk,5
 tests/cooperative-vector/add.slang,5,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;vk,6
@@ -2294,6 +2300,7 @@ tests/diagnostics/syntax-error-op-line-3.slang,5,0,False,True,True,linux;macos;w
 tests/diagnostics/syntax-error-op-line.slang,5,0,False,True,True,linux;macos;windows,No render API,5
 tests/diagnostics/synthesized-accessor-receiver-mutability.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/synthesized-method-note.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/diagnostics/target-switch-default-before-case.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/target-switch-multi-target-case.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/tessellation-invalid-output-topology.slang,8,0,False,True,True,linux;macos;windows,No render API,8
 tests/diagnostics/tessellation-legalize-array-size-too-big.slang,2,0,False,True,True,linux;macos;windows,No render API,2
@@ -2368,6 +2375,7 @@ tests/diagnostics/wavesize-invalid-size.slang,1,0,False,True,True,linux;macos;wi
 tests/diagnostics/while-predicate-type.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/x-macro-line-continuation.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/dispatcher/smoke.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/downstream-validation/cuda-opt-out.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/downstream-validation/unsupported-target.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/downstream-validation/valid-output.slang,8,0,False,True,True,linux;macos;windows,No render API,8
 tests/downstream/dxc-x-arg.slang,2,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,18
@@ -2496,9 +2504,9 @@ tests/functional/import-required.slang,1,0,False,True,True,linux;macos;windows,N
 tests/functional/numerics-interoperability.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/functional/runtime-values.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/functional/unsized-array.slang,1,0,False,True,True,linux;macos;windows,No render API,1
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture1d.slang,0,3,False,False,False,,,2
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture1darray.slang,0,3,False,False,False,,,2
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2d.slang,0,3,False,False,False,,,2
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture1darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2darray.slang,0,3,False,False,False,,,2
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2dms.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2dmsarray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
@@ -2560,8 +2568,8 @@ tests/generated/capabilities/texture/types/gen-types-metal-texture1d.slang,2,1,F
 tests/generated/capabilities/texture/types/gen-types-metal-texture1darray.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
 tests/generated/capabilities/texture/types/gen-types-metal-texture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
 tests/generated/capabilities/texture/types/gen-types-metal-texture2darray.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
-tests/generated/capabilities/texture/types/gen-types-metal-texture2dms.slang,0,3,False,False,False,,,2
-tests/generated/capabilities/texture/types/gen-types-metal-texture2dmsarray.slang,0,3,False,False,False,,,2
+tests/generated/capabilities/texture/types/gen-types-metal-texture2dms.slang,1,2,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-metal-texture2dmsarray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-metal-texture3d.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
 tests/generated/capabilities/texture/types/gen-types-metal-texturecube.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
 tests/generated/capabilities/texture/types/gen-types-metal-texturecubearray.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
@@ -2892,7 +2900,7 @@ tests/hlsl-intrinsic/scalar-double-vk-intrinsic.slang,2,0,False,True,True,linux;
 tests/hlsl-intrinsic/scalar-double.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;llvm,3
 tests/hlsl-intrinsic/scalar-float.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/hlsl-intrinsic/scalar-fp8.slang,1,0,False,True,True,linux,cuda,5
-tests/hlsl-intrinsic/scalar-half.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;vk,3
+tests/hlsl-intrinsic/scalar-half.slang,2,0,False,True,True,linux;macos;windows,cpu;cuda;vk,3
 tests/hlsl-intrinsic/scalar-int.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/hlsl-intrinsic/scalar-int64.slang,3,0,False,True,True,linux;macos;windows,cpu;cuda;dx12;llvm;metal;vk,6
 tests/hlsl-intrinsic/scalar-swizzling.slang,2,0,False,True,True,linux;macos;windows,cuda;llvm;vk,3
@@ -3210,7 +3218,9 @@ tests/language-feature/capability/no-spurious-capability-for-inverse.slang,1,0,F
 tests/language-feature/capability/profile-implicitly-upgraded.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/language-feature/capability/sm-6-0-subgroup-basic-no-warning.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/capability/specializeTargetSwitch.slang,9,0,False,True,True,linux;macos;windows,No render API,9
+tests/language-feature/capability/stage-switch-default-requires-capability.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/language-feature/capability/stage-switch-require-target.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/capability/target-switch-default-before-case.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/language-feature/capability/target-switch-merge-target-rule-1.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/capability/target-switch-merge-target-rule.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/capability/testing-framework-with-profiles.slang,6,0,False,True,True,linux;macos;windows,No render API;cuda;dx12;glsl;metal;vk;wgpu,16
@@ -4309,6 +4319,11 @@ tests/language-feature/struct-field-initializers/struct-field-initializer-static
 tests/language-feature/struct-field-initializers/struct-field-initializer.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/struct-field-initializers/struct-field-no-initializer-complex-types.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/struct-in-func.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/language-feature/substatement-scope/decl-not-visible-after-statement.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/substatement-scope/decl-reads-outer-variable.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/language-feature/substatement-scope/for-step-cannot-see-body-decl.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/substatement-scope/glsl-substatement-scope.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/language-feature/substatement-scope/unbraced-body-shadows-bound-name.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/switch-fallthrough/basic-fallthrough-var.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
 tests/language-feature/switch-fallthrough/fallthrough-break-label.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
 tests/language-feature/switch-fallthrough/fallthrough-chain.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
@@ -4674,7 +4689,7 @@ tests/metal/system-val-conversion.slang,3,0,False,True,True,linux;macos;windows,
 tests/metal/test_buffer.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/metal/test_descriptor_handle.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/texture-binding-index.slang,2,0,False,True,True,linux;macos;windows,No render API,2
-tests/metal/texture-multisample.slang,1,1,False,True,True,linux;macos;windows,No render API,2
+tests/metal/texture-multisample.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/metal/texture-sampler-less.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/metal/texture-store-vector.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/metal/texture-write.slang,1,2,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;metal;vk,9
@@ -4695,19 +4710,19 @@ tests/modules/type-traits-module-test.slang,2,0,False,True,True,linux;macos;wind
 tests/neural/activation-coopmat-vector-test.slang,2,0,False,True,True,linux,cuda;vk,2
 tests/neural/activation-functions-test.slang,4,0,False,True,True,linux;macos,cuda;metal;vk,3
 tests/neural/activation-with-fflayer-test.slang,4,0,False,True,True,linux;macos,cuda;metal;vk,3
-tests/neural/basic-coopmat-vector-test.slang,6,0,False,True,True,linux,No render API;cuda;vk,6
+tests/neural/basic-coopmat-vector-test.slang,6,0,False,True,True,linux;windows,No render API;cuda;vk,6
 tests/neural/basic-coopmat-vector-tiled-layout-test.slang,7,0,False,True,True,linux;macos,cuda;metal;vk,7
 tests/neural/basic-ilayer-ffn-backward-test.slang,3,0,False,True,True,linux;macos,cuda;metal;vk,3
 tests/neural/basic-ilayer-ffn-forward-test.slang,4,0,False,True,True,linux;macos,cuda;metal;vk,3
 tests/neural/basic-ilayer-frontend-smoke-test.slang,4,0,False,True,True,linux;macos,cuda;metal;vk,3
-tests/neural/basic-inline-vector-test-bindless-storage.slang,7,0,False,True,True,linux;macos,No render API;cuda;metal;vk,8
+tests/neural/basic-inline-vector-test-bindless-storage.slang,7,0,False,True,True,linux;macos;windows,No render API;cuda;metal;vk,8
 tests/neural/basic-inline-vector-test.slang,5,0,False,True,True,linux;macos,cuda;metal;vk,4
 tests/neural/basic-pointer-address-extension.slang,0,4,False,False,False,,,4
 tests/neural/bias-sum-reduce.slang,4,0,False,True,True,linux;macos,cuda;metal;vk,4
-tests/neural/fflayer-autodiff-backward-test.slang,4,0,False,True,True,linux,No render API;cuda;vk,4
-tests/neural/fflayer-no-bias-test.slang,4,0,False,True,True,linux,No render API;cuda;vk,4
-tests/neural/fflayer-two-storage-forward-test.slang,5,0,False,True,True,linux;macos,No render API;cuda;metal;vk,4
-tests/neural/fflayer-wavetangled-vector-test.slang,9,0,False,True,True,linux,No render API;cuda;vk,9
+tests/neural/fflayer-autodiff-backward-test.slang,4,0,False,True,True,linux;windows,No render API;cuda;vk,4
+tests/neural/fflayer-no-bias-test.slang,4,0,False,True,True,linux;windows,No render API;cuda;vk,4
+tests/neural/fflayer-two-storage-forward-test.slang,5,0,False,True,True,linux;macos;windows,No render API;cuda;metal;vk,4
+tests/neural/fflayer-wavetangled-vector-test.slang,9,0,False,True,True,linux;windows,No render API;cuda;vk,9
 tests/neural/fflayer-wavetangled-vector-tiled-test.slang,4,0,False,True,True,linux;macos,cuda;metal;vk,4
 tests/neural/hash-function-test.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;glsl;llvm;metal;vk,6
 tests/neural/mma-helper-test-multi-warps-arbitrary-size.slang,8,0,False,True,True,linux,cuda;vk,8
