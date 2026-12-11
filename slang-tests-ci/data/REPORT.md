@@ -1,19 +1,19 @@
 # Slang test coverage tracker
 
-Run: [48449478997](https://github.com/shader-slang/slang/actions/runs/48449478997) · 2026-12-10T01:34:11Z · success
-Tested merge commit: `e6faf9422481509a7ebd575c430cbadea8e2904c`. PR head: `e6faf9422481509a7ebd575c430cbadea8e2904c`.
+Run: [48712628367](https://github.com/shader-slang/slang/actions/runs/48712628367) · 2026-12-11T04:21:35Z · success
+Tested merge commit: `4c3000c47108bcea6aa0a1bbb2e55118c70d845a`. PR head: `4c3000c47108bcea6aa0a1bbb2e55118c70d845a`.
 
-**5,526 active test files**, **10,416 active directives**, **22,569 distinct expanded cases observed** across 16 standard CI test jobs.
-Another 287 files have only disabled directives or TEST_IGNORE_FILE; 482 disabled directives in the inventory.
+**5,570 active test files**, **10,360 active directives**, **22,644 distinct expanded cases observed** across 16 standard CI test jobs.
+Another 343 files have only disabled directives or TEST_IGNORE_FILE; 613 disabled directives in the inventory.
 
 ## Test execution by operating system
 
 | OS | Executed cases / reported cases | Case coverage |
 |---|---:|---:|
-| linux | 15,736 / 22,569 | 69.72% |
-| windows | 19,687 / 22,569 | 87.23% |
-| macos | 11,815 / 22,569 | 52.35% |
-| ALL | 21,766 / 22,569 | 96.44% |
+| linux | 15,795 / 22,644 | 69.75% |
+| windows | 19,745 / 22,644 | 87.2% |
+| macos | 11,776 / 22,644 | 52.0% |
+| ALL | 21,718 / 22,644 | 95.91% |
 
 ## Render API execution coverage
 
@@ -21,17 +21,17 @@ Cell = distinct executed cases / cases with that render API or path observed any
 
 | Render API / path | Observed cases | Linux | Windows | macOS | Any OS |
 |---|---:|---:|---:|---:|---:|
-| No render API | 7,632 | 7,156 (93.76%) | 7,249 (94.98%) | 7,212 (94.5%) | 7,384 (96.75%) |
-| cpu | 1,730 | 1,629 (94.16%) | 1,629 (94.16%) | 1,629 (94.16%) | 1,629 (94.16%) |
-| cuda | 2,044 | 1,976 (96.67%) | 1,787 (87.43%) | 0 (0.0%) | 1,977 (96.72%) |
-| dx11 | 1,376 | 0 (0.0%) | 1,339 (97.31%) | 0 (0.0%) | 1,339 (97.31%) |
-| dx12 | 1,659 | 0 (0.0%) | 1,580 (95.24%) | 0 (0.0%) | 1,580 (95.24%) |
-| glsl | 1,553 | 1,551 (99.87%) | 1,550 (99.81%) | 0 (0.0%) | 1,551 (99.87%) |
-| llvm | 1,492 | 1,408 (94.37%) | 1,408 (94.37%) | 1,408 (94.37%) | 1,408 (94.37%) |
-| metal | 1,623 | 0 (0.0%) | 0 (0.0%) | 1,562 (96.24%) | 1,562 (96.24%) |
-| mtl | 9 | 0 (0.0%) | 0 (0.0%) | 4 (44.44%) | 4 (44.44%) |
-| vk | 2,092 | 2,016 (96.37%) | 1,832 (87.57%) | 0 (0.0%) | 2,019 (96.51%) |
-| wgpu | 1,359 | 0 (0.0%) | 1,313 (96.62%) | 0 (0.0%) | 1,313 (96.62%) |
+| No render API | 7,619 | 7,195 (94.43%) | 7,288 (95.66%) | 7,161 (93.99%) | 7,316 (96.02%) |
+| cpu | 1,751 | 1,639 (93.6%) | 1,639 (93.6%) | 1,639 (93.6%) | 1,639 (93.6%) |
+| cuda | 2,055 | 1,977 (96.2%) | 1,788 (87.01%) | 0 (0.0%) | 1,978 (96.25%) |
+| dx11 | 1,381 | 0 (0.0%) | 1,339 (96.96%) | 0 (0.0%) | 1,339 (96.96%) |
+| dx12 | 1,673 | 0 (0.0%) | 1,580 (94.44%) | 0 (0.0%) | 1,580 (94.44%) |
+| glsl | 1,556 | 1,554 (99.87%) | 1,553 (99.81%) | 0 (0.0%) | 1,554 (99.87%) |
+| llvm | 1,494 | 1,409 (94.31%) | 1,409 (94.31%) | 1,409 (94.31%) | 1,409 (94.31%) |
+| metal | 1,624 | 0 (0.0%) | 0 (0.0%) | 1,563 (96.24%) | 1,563 (96.24%) |
+| mtl | 13 | 0 (0.0%) | 0 (0.0%) | 4 (30.77%) | 4 (30.77%) |
+| vk | 2,115 | 2,021 (95.56%) | 1,837 (86.86%) | 0 (0.0%) | 2,024 (95.7%) |
+| wgpu | 1,363 | 0 (0.0%) | 1,312 (96.26%) | 0 (0.0%) | 1,312 (96.26%) |
 
 ## Counting rules and limits
 
