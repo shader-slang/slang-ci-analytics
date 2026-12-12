@@ -743,6 +743,7 @@ tests/bugs/gh-14645.slang,4,0,False,True,True,linux;macos;windows,No render API;
 tests/bugs/gh-14822-embedded-nul-comment.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/bugs/gh-14822-embedded-nul-literal.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/bugs/gh-14822-embedded-nul.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/bugs/gh-14833-big-uint64-to-float.slang,1,0,False,True,True,linux;macos;windows,cpu;vk,2
 tests/bugs/gh-171.slang,1,0,False,True,True,windows,No render API,1
 tests/bugs/gh-172.slang,1,0,False,True,True,windows,No render API,1
 tests/bugs/gh-1990.slang,3,0,False,True,True,linux;windows,dx11;dx12;vk,3
@@ -1511,6 +1512,7 @@ tests/cpu-program/odd-sized-buffer-init.slang,1,0,False,True,True,linux;macos;wi
 tests/cpu-program/pointer-basics.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/pointer-deref.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/string-passing.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/cpu-program/throw-class-and-string.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cross-compile/array-of-buffers.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/cross-compile/barriers.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/cross-compile/barycentrics-nv.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -2116,6 +2118,7 @@ tests/diagnostics/lexer/unterminated-string-literal-eof.slang,1,0,False,True,Tru
 tests/diagnostics/lexer/unterminated-string-literal.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/line-directive-display.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/local-line.slang,6,0,False,True,True,linux;macos;windows,No render API,6
+tests/diagnostics/local-resource-array-read-before-store.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/diagnostics/local-used-before-declared.slang,1,0,False,True,True,windows,No render API,1
 tests/diagnostics/local-used-in-own-declaration.slang,1,0,False,True,True,windows,No render API,1
 tests/diagnostics/lvalue-in-bwd-diff.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -2558,16 +2561,20 @@ tests/front-end/typedef.slang,1,0,False,True,True,linux;macos;windows,No render 
 tests/front-end/uav-write.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/front-end/unicode-identifier.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/front-end/vector-member.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/functional/array-instructions-ir.slang,3,0,False,True,True,linux;macos;windows,No render API,3
+tests/functional/array-of-class-references.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/functional/codegen.slang,7,0,False,True,True,linux;macos;windows,No render API,7
 tests/functional/experimental-feature-required.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/functional/import-required.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/functional/indirect-calls.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/functional/no-diff-in-differentiable-function.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/functional/numerics-interoperability.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/functional/runtime-values.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/functional/unsized-array.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture1darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2darray.slang,0,3,False,False,False,,,2
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2dms.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture2dmsarray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-depthtexture3d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
@@ -2580,13 +2587,13 @@ tests/generated/capabilities/texture/types/gen-types-glsl-vk-rasterizerorderedte
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-rasterizerorderedtexture2d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-rasterizerorderedtexture2darray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-rasterizerorderedtexture3d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture1darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2dms.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2dmsarray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture3d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture1d.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture1darray.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2d.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2darray.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2dms.slang,2,1,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture2dmsarray.slang,2,1,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-rwtexture3d.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-texture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-texture1darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-texture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
@@ -2596,11 +2603,11 @@ tests/generated/capabilities/texture/types/gen-types-glsl-vk-texture2dmsarray.sl
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-texture3d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-texturecube.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-glsl-vk-texturecubearray.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture1darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture2darray.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
-tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture3d.slang,2,1,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture1d.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture1darray.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture2d.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture2darray.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
+tests/generated/capabilities/texture/types/gen-types-glsl-vk-wtexture3d.slang,3,0,False,True,True,linux;macos;windows,No render API;glsl,3
 tests/generated/capabilities/texture/types/gen-types-metal-depthtexture1d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-metal-depthtexture1darray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-metal-depthtexture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;metal,3
@@ -2661,20 +2668,20 @@ tests/generated/capabilities/texture/types/gen-types-wgsl-rwtexture2darray.slang
 tests/generated/capabilities/texture/types/gen-types-wgsl-rwtexture2dms.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-wgsl-rwtexture2dmsarray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-wgsl-rwtexture3d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-wgsl-texture1d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-wgsl-texture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/capabilities/texture/types/gen-types-wgsl-texture1darray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-wgsl-texture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/capabilities/texture/types/gen-types-wgsl-texture2darray.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
-tests/generated/capabilities/texture/types/gen-types-wgsl-texture2dms.slang,1,2,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-wgsl-texture2dms.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/capabilities/texture/types/gen-types-wgsl-texture2dmsarray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
 tests/generated/capabilities/texture/types/gen-types-wgsl-texture3d.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/capabilities/texture/types/gen-types-wgsl-texturecube.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/capabilities/texture/types/gen-types-wgsl-texturecubearray.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
-tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture1d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture1d.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture1darray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture2d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture2darray.slang,1,2,False,True,True,linux;macos;windows,No render API,2
-tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture3d.slang,1,2,False,True,True,linux;macos;windows,No render API,2
+tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture2d.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
+tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture2darray.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
+tests/generated/capabilities/texture/types/gen-types-wgsl-wtexture3d.slang,2,1,False,True,True,linux;macos;windows,No render API;wgpu,3
 tests/generated/generics/gen-generic-type-promotion-inference-64bit.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda,2
 tests/generated/generics/gen-generic-type-promotion-inference.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;glsl;vk,4
 tests/generated/generics/gen-generic-type-promotion-tie-rejection.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -2901,6 +2908,7 @@ tests/hlsl-intrinsic/min-max-builtin-arithmetic-shaped-nan.slang,2,0,False,True,
 tests/hlsl-intrinsic/min-max-builtin-arithmetic-shaped.slang,7,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk,14
 tests/hlsl-intrinsic/min-max-iarithmetic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/hlsl-intrinsic/min-max-overload.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/hlsl-intrinsic/msad4.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;vk,7
 tests/hlsl-intrinsic/packed/pack-unpack-float.slang,8,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx12;glsl;llvm;metal;vk,12
 tests/hlsl-intrinsic/packed/pack-unpack.slang,8,0,False,True,True,linux;macos;windows,cpu;cuda;dx12;llvm;metal;vk;wgpu,13
 tests/hlsl-intrinsic/packed/unpack-float.slang,3,0,False,True,True,linux;macos;windows,cpu;cuda;dx12;glsl;llvm;metal;vk;wgpu,8
@@ -3800,6 +3808,9 @@ tests/language-feature/error-handling/entry-point-catches-error.slang,1,0,False,
 tests/language-feature/error-handling/generics.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/error-handling/non-trivial-error-type.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/error-handling/optional-result.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;llvm,3
+tests/language-feature/error-handling/resource-result.slang,2,0,False,True,True,linux;macos;windows,No render API,2
+tests/language-feature/error-handling/result-shared-default-value.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/error-handling/string-result.slang,1,0,False,True,True,linux;macos;windows,llvm,1
 tests/language-feature/error-handling/synthesized-witness-mismatch.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/error-handling/synthesized-witness.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/error-handling/throw-in-defer.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -5156,6 +5167,7 @@ tests/reflection/explicit-register-space.slang,1,0,False,True,True,linux;macos;w
 tests/reflection/gh-55.glsl,0,1,False,False,False,,,1
 tests/reflection/global-type-params.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/reflection/global-uniforms.hlsl,1,0,True,False,False,,,0
+tests/reflection/glsl-ssbo-structured-buffer.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/reflection/int-matrix-buffer-layout.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/reflection/ir-type-alignment-attr-existential.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/reflection/ir-type-alignment-attr.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -5449,6 +5461,7 @@ tests/spirv/double-atomic-add-byte-address-buffer.slang,1,0,False,True,True,linu
 tests/spirv/draw-index.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/spirv/duplicate-array-type-bug.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/empty-module.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/spirv/empty-struct-array-init.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/existential-ptr.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;glsl;llvm;metal;vk,6
 tests/spirv/explicit-context-validation-builtin-compute-glsl.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/explicit-context-validation-builtin-compute-hlsl.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -5494,6 +5507,9 @@ tests/spirv/large-array-stride.slang,1,0,False,True,True,linux;macos;windows,No 
 tests/spirv/large-struct-pack.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;glsl;llvm;metal;vk;wgpu,8
 tests/spirv/large-struct-ptr.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/large-struct.slang,3,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx12;vk,5
+tests/spirv/local-texture-array-element-stores-binding.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/spirv/local-texture-array-element-stores-merge.slang,2,0,False,True,True,linux;macos;windows,No render API,2
+tests/spirv/local-texture-array-element-stores.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/spirv/matrix-bool-lowering.slang,1,0,False,True,True,linux;macos;windows,dx11;dx12;glsl;metal;vk;wgpu,6
 tests/spirv/matrix-integer-all-widths.slang,4,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;glsl;vk,7
 tests/spirv/matrix-integer-lowering.slang,2,0,False,True,True,linux;macos;windows,dx11;dx12;glsl;llvm;metal;vk;wgpu,14
@@ -5501,6 +5517,7 @@ tests/spirv/matrix-layout-dedup-specialization.slang,1,0,False,True,True,linux;m
 tests/spirv/matrix-layout-enum-value-use.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/matrix-layout-late-specialize.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/matrix-vertex-input.slang,2,0,False,True,True,linux;windows,dx11;dx12;glsl;vk,13
+tests/spirv/mesh-output-adapted-component-writes.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/spirv/mesh-primitive.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/mesh-shader-invert-y.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/spirv/mod-spirv-opfmod.slang,3,0,False,True,True,linux;macos;windows,No render API,3
@@ -5728,6 +5745,7 @@ tests/spirv/wave-get-wave-index-raytracing.slang,2,0,False,True,True,linux;macos
 tests/spirv/wave-lane-builtins-fragment-flat.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/while-continue.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/write-only-image-capability.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/spirv/zero-array-constant-null.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/type/texture-sampler/combined-texture-sampler-array.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/type/texture-sampler/texture-sampler-2d.slang,1,0,False,True,True,linux;windows,cuda;glsl;vk,3
 tests/vkray/anyhit.slang,2,0,False,True,True,linux;macos;windows,No render API,2
