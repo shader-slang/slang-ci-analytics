@@ -33,13 +33,13 @@
 <div class="container">
 
 <h1>CI System Health</h1>
-<p style="color:#6c757d">Last updated: 2026-12-15 12:21 UTC</p>
+<p style="color:#6c757d">Last updated: 2026-12-15 12:46 UTC</p>
 
 <h2>Queue Status</h2>
 
 <div>
   <div class="stat-card"><div class="value">5</div><div class="label">Jobs Queued</div></div>
-  <div class="stat-card"><div class="value">10</div><div class="label">Jobs Running</div></div>
+  <div class="stat-card"><div class="value">52</div><div class="label">Jobs Running</div></div>
   <div class="stat-card"><div class="value">15</div><div class="label">Runs Queued</div></div>
   <div class="stat-card"><div class="value">4</div><div class="label">Runs In Progress</div></div>
 </div>
@@ -47,20 +47,24 @@
 
 <h3>Queue Depth by Runner Group</h3>
 <table><tr><th>Group</th><th>Queued</th><th>Running</th><th>Runners</th></tr>
-<tr><td>Windows Build (GCP)</td><td>0</td><td>1</td><td>0 idle / 1 total</td></tr>
-<tr><td>Linux (GH)</td><td>0</td><td>3</td><td>(cloud)</td></tr>
-<tr><td>Linux ARM64 (GH)</td><td>0</td><td>1</td><td>(cloud)</td></tr>
-<tr><td>macOS (GH)</td><td>0</td><td>2</td><td>(cloud)</td></tr>
-<tr><td>Other</td><td>5</td><td>3</td><td>(cloud)</td></tr>
+<tr><td>Linux SM80Plus GPU (GCP)</td><td>0</td><td>4</td><td>0 idle / 4 total</td></tr>
+<tr><td>Linux GPU (GCP)</td><td>1</td><td>3</td><td>0 idle / 3 total</td></tr>
+<tr><td>Windows GPU (GCP)</td><td>0</td><td>9</td><td>0 idle / 9 total</td></tr>
+<tr><td>Windows</td><td>0</td><td>3</td><td>0 idle / 3 total</td></tr>
+<tr><td>Linux (GH)</td><td>0</td><td>10</td><td>(cloud)</td></tr>
+<tr><td>Linux ARM64 (GH)</td><td>0</td><td>2</td><td>(cloud)</td></tr>
+<tr><td>macOS (GH)</td><td>0</td><td>9</td><td>(cloud)</td></tr>
+<tr><td>Windows (GH)</td><td>0</td><td>5</td><td>(cloud)</td></tr>
+<tr><td>Other</td><td>4</td><td>7</td><td>(cloud)</td></tr>
 </table>
 
 <h3>Longest Waiting Jobs</h3>
 <table><tr><th>Wait</th><th>Job</th><th>Branch</th></tr>
-<tr><td>59m 46s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49523481192/job/152485355350" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>runtime-array-object</td></tr>
-<tr><td>56m 38s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49524531131/job/152487280536" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>dictionary</td></tr>
-<tr><td>45m 43s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49524530806/job/152493891926" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>array-list</td></tr>
-<tr><td>41m 57s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49524531036/job/152496151915" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>collections-debug-checks</td></tr>
-<tr><td>39m 36s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49528470809/job/152497337244" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>nested-optional-some-none</td></tr>
+<tr><td>1h 25m</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49523481192/job/152485355350" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>runtime-array-object</td></tr>
+<tr><td>1h 05m</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49528470809/job/152497337244" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>nested-optional-some-none</td></tr>
+<tr><td>7m 37s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538883925/job/152532826631" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>dictionary</td></tr>
+<tr><td>2m 24s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152536096153" target="_blank" rel="noopener noreferrer">test-linux-release-gcc-x86_64-rhi / test-slang-rhi</a></td><td>array-list</td></tr>
+<tr><td>1m 05s</td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538886738/job/152536920034" target="_blank" rel="noopener noreferrer">test-falcor / Test (Falcor)</a></td><td>collections-debug-checks</td></tr>
 </table>
 
 
@@ -227,22 +231,25 @@
 
 <div style="border-left:4px solid #198754;background:#d1e7dd;padding:12px 18px;margin-bottom:14px;border-radius:4px">
   <span style="background:#198754;color:white;padding:2px 8px;border-radius:3px;font-size:0.8em">OK</span>
-  <strong style="margin-left:8px">7 / 60 hosted runners in use (12%)</strong>
+  <strong style="margin-left:8px">33 / 60 hosted runners in use (55%)</strong>
   &nbsp;&nbsp;<span style="color:#6c757d">queued jobs: 0</span>
 </div>
 <h3>In Use by Workflow</h3>
 <table><tr><th>Workflow</th><th>Jobs</th></tr>
-<tr><td>Populate sccache</td><td>5</td></tr>
-<tr><td>CI</td><td>1</td></tr>
+<tr><td>CI</td><td>21</td></tr>
+<tr><td>Nightly Slang Static</td><td>10</td></tr>
 <tr><td>CI Health</td><td>1</td></tr>
+<tr><td>Populate sccache</td><td>1</td></tr>
 </table>
 <h3>In Use by Label</h3>
 <table><tr><th>Hosted Label</th><th>Jobs</th></tr>
-<tr><td>macos-latest</td><td>2</td></tr>
-<tr><td>ubuntu-22.04</td><td>2</td></tr>
-<tr><td>ubuntu-24.04-arm</td><td>1</td></tr>
-<tr><td>ubuntu-latest</td><td>1</td></tr>
-<tr><td>windows-11-vs2026-arm</td><td>1</td></tr>
+<tr><td>macos-latest</td><td>9</td></tr>
+<tr><td>ubuntu-22.04</td><td>7</td></tr>
+<tr><td>windows-11-vs2026-arm</td><td>5</td></tr>
+<tr><td>windows-2022</td><td>5</td></tr>
+<tr><td>ubuntu-latest</td><td>3</td></tr>
+<tr><td>ubuntu-24.04</td><td>2</td></tr>
+<tr><td>ubuntu-24.04-arm</td><td>2</td></tr>
 </table>
 
 
@@ -462,19 +469,19 @@ function copyChart(canvasId, bg) {
 }
 
 // All snapshot data
-const allTimestamps = ["12:15", "12:45", "13:15", "13:30", "13:45", "14:15", "14:30", "14:45", "15:15", "15:30", "15:45", "16:15", "16:30", "16:45", "17:00", "17:15", "17:30", "17:45", "18:15", "18:30", "18:45", "19:00", "19:15", "19:30", "19:45", "20:00", "20:15", "20:30", "20:45", "21:00", "21:15", "21:30", "21:45", "22:00", "22:15", "22:30", "22:45", "23:00", "23:15", "23:30", "23:45", "00:30", "01:00", "01:15", "01:45", "02:15", "02:30", "02:45", "03:15", "03:30", "03:45", "04:15", "04:30", "04:45", "05:15", "05:30", "05:45", "06:15", "06:45", "07:15", "07:30", "07:45", "08:15", "08:30", "08:45", "09:15", "09:30", "09:45", "10:15", "10:30", "10:45", "11:00", "11:15", "11:30", "11:45", "12:15"];
-const allRunnerData = {"Linux GPU (GCP)": [0, 0, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 4, 1, 3, 0, 2, 0, 4, 0, 4, 1, 0, 1, 2, 3, 0, 0, 0, 8, 0, 0, 0, 3, 0, 3, 0, 0, 0, 0, 1, 4, 0, 0, 0, 3, 1, 1, 1, 0, 1, 3, 0], "Linux SM80Plus GPU (GCP)": [2, 0, 4, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 2, 3, 2, 0, 1, 0, 3, 0, 1, 0, 4, 4, 1, 4, 1, 0, 2, 3, 0, 0, 0, 3, 0, 1, 0, 0, 0, 0, 2, 2, 0, 0, 0, 4, 2, 1, 1, 4, 0, 3, 0], "Windows Build (GCP)": [4, 2, 0, 0, 0, 2, 1, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 3, 0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 3, 3, 6, 1, 1, 0, 1, 0, 0, 3, 6, 0, 4, 3, 3, 7, 0, 0, 2, 0, 0, 0, 5, 0, 0, 1, 0, 0, 0, 2, 6, 2, 0, 0, 2, 0, 0, 0, 3, 6, 2, 0, 1], "Windows GPU (GCP)": [2, 4, 8, 4, 1, 0, 2, 1, 4, 3, 3, 3, 2, 0, 0, 0, 0, 0, 6, 4, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 7, 14, 6, 7, 3, 3, 9, 4, 4, 6, 5, 12, 8, 6, 13, 8, 0, 0, 13, 5, 0, 4, 0, 1, 4, 4, 2, 2, 6, 7, 3, 5, 4, 9, 10, 7, 3, 6, 10, 13, 0]};
-const allRunsInProgress = [4, 3, 3, 5, 4, 4, 2, 4, 2, 2, 8, 2, 3, 3, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 6, 2, 1, 1, 1, 2, 2, 1, 1, 1, 4, 4, 4, 3, 4, 6, 8, 4, 5, 8, 9, 9, 6, 7, 7, 6, 6, 8, 7, 6, 4, 5, 4, 5, 3, 2, 5, 4, 3, 3, 4, 3, 4, 3, 3, 3, 3, 3, 3, 4];
-const allRunsQueued = [11, 11, 12, 10, 10, 11, 11, 10, 11, 11, 11, 12, 10, 10, 10, 10, 10, 11, 11, 11, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 22, 15, 18, 15, 13, 15, 15, 13, 12, 11, 13, 14, 16, 14, 15, 19, 15, 15, 17, 16, 13, 14, 14, 13, 11, 13, 10, 10, 11, 11, 12, 14, 14, 12, 13, 16, 16, 15, 17, 17, 17, 16, 15];
-const allJobsQueued = [2, 3, 4, 0, 0, 2, 1, 0, 1, 3, 7, 2, 0, 0, 0, 0, 0, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 24, 35, 24, 13, 5, 11, 6, 3, 6, 1, 5, 8, 14, 11, 8, 23, 5, 5, 13, 20, 3, 4, 8, 6, 1, 10, 0, 0, 3, 2, 10, 13, 8, 2, 3, 19, 7, 5, 34, 28, 46, 22, 5];
-const allJobsRunning = [29, 24, 48, 12, 6, 17, 11, 7, 24, 18, 29, 27, 5, 3, 2, 1, 1, 18, 8, 6, 2, 2, 18, 16, 8, 18, 7, 2, 1, 1, 1, 2, 2, 60, 51, 64, 45, 22, 26, 19, 11, 37, 29, 52, 39, 74, 69, 60, 78, 46, 24, 42, 30, 28, 11, 36, 32, 7, 29, 13, 12, 19, 24, 55, 51, 32, 20, 28, 53, 31, 21, 62, 75, 54, 48, 10];
+const allTimestamps = ["12:45", "13:15", "13:30", "13:45", "14:15", "14:30", "14:45", "15:15", "15:30", "15:45", "16:15", "16:30", "16:45", "17:00", "17:15", "17:30", "17:45", "18:15", "18:30", "18:45", "19:00", "19:15", "19:30", "19:45", "20:00", "20:15", "20:30", "20:45", "21:00", "21:15", "21:30", "21:45", "22:00", "22:15", "22:30", "22:45", "23:00", "23:15", "23:30", "23:45", "00:30", "01:00", "01:15", "01:45", "02:15", "02:30", "02:45", "03:15", "03:30", "03:45", "04:15", "04:30", "04:45", "05:15", "05:30", "05:45", "06:15", "06:45", "07:15", "07:30", "07:45", "08:15", "08:30", "08:45", "09:15", "09:30", "09:45", "10:15", "10:30", "10:45", "11:00", "11:15", "11:30", "11:45", "12:15", "12:45"];
+const allRunnerData = {"Linux GPU (GCP)": [0, 4, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 1, 4, 1, 3, 0, 2, 0, 4, 0, 4, 1, 0, 1, 2, 3, 0, 0, 0, 8, 0, 0, 0, 3, 0, 3, 0, 0, 0, 0, 1, 4, 0, 0, 0, 3, 1, 1, 1, 0, 1, 3, 0, 3], "Linux SM80Plus GPU (GCP)": [0, 4, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 3, 2, 3, 2, 0, 1, 0, 3, 0, 1, 0, 4, 4, 1, 4, 1, 0, 2, 3, 0, 0, 0, 3, 0, 1, 0, 0, 0, 0, 2, 2, 0, 0, 0, 4, 2, 1, 1, 4, 0, 3, 0, 4], "Windows Build (GCP)": [2, 0, 0, 0, 2, 1, 0, 2, 0, 0, 2, 0, 0, 0, 0, 0, 3, 0, 0, 0, 0, 3, 0, 0, 2, 0, 0, 0, 0, 0, 0, 1, 3, 3, 6, 1, 1, 0, 1, 0, 0, 3, 6, 0, 4, 3, 3, 7, 0, 0, 2, 0, 0, 0, 5, 0, 0, 1, 0, 0, 0, 2, 6, 2, 0, 0, 2, 0, 0, 0, 3, 6, 2, 0, 1, 0], "Windows GPU (GCP)": [4, 8, 4, 1, 0, 2, 1, 4, 3, 3, 3, 2, 0, 0, 0, 0, 0, 6, 4, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 7, 14, 6, 7, 3, 3, 9, 4, 4, 6, 5, 12, 8, 6, 13, 8, 0, 0, 13, 5, 0, 4, 0, 1, 4, 4, 2, 2, 6, 7, 3, 5, 4, 9, 10, 7, 3, 6, 10, 13, 0, 9]};
+const allRunsInProgress = [3, 3, 5, 4, 4, 2, 4, 2, 2, 8, 2, 3, 3, 2, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 3, 6, 2, 1, 1, 1, 2, 2, 1, 1, 1, 4, 4, 4, 3, 4, 6, 8, 4, 5, 8, 9, 9, 6, 7, 7, 6, 6, 8, 7, 6, 4, 5, 4, 5, 3, 2, 5, 4, 3, 3, 4, 3, 4, 3, 3, 3, 3, 3, 3, 4, 4];
+const allRunsQueued = [11, 12, 10, 10, 11, 11, 10, 11, 11, 11, 12, 10, 10, 10, 10, 10, 11, 11, 11, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 22, 15, 18, 15, 13, 15, 15, 13, 12, 11, 13, 14, 16, 14, 15, 19, 15, 15, 17, 16, 13, 14, 14, 13, 11, 13, 10, 10, 11, 11, 12, 14, 14, 12, 13, 16, 16, 15, 17, 17, 17, 16, 15, 15];
+const allJobsQueued = [3, 4, 0, 0, 2, 1, 0, 1, 3, 7, 2, 0, 0, 0, 0, 0, 3, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 24, 35, 24, 13, 5, 11, 6, 3, 6, 1, 5, 8, 14, 11, 8, 23, 5, 5, 13, 20, 3, 4, 8, 6, 1, 10, 0, 0, 3, 2, 10, 13, 8, 2, 3, 19, 7, 5, 34, 28, 46, 22, 5, 5];
+const allJobsRunning = [24, 48, 12, 6, 17, 11, 7, 24, 18, 29, 27, 5, 3, 2, 1, 1, 18, 8, 6, 2, 2, 18, 16, 8, 18, 7, 2, 1, 1, 1, 2, 2, 60, 51, 64, 45, 22, 26, 19, 11, 37, 29, 52, 39, 74, 69, 60, 78, 46, 24, 42, 30, 28, 11, 36, 32, 7, 29, 13, 12, 19, 24, 55, 51, 32, 20, 28, 53, 31, 21, 62, 75, 54, 48, 10, 52];
 
-const gpuQuotaCharts = [{"id": "gpuQuota", "metric": "NVIDIA_T4_GPUS", "name": "T4", "regionData": {"us-central1": [2, 0, 7, 2, 0, 1, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 1, 2, 8, 8, 6, 3, 1, 2, 2, 8, 1, 5, 2, 4, 7, 6, 5, 6, 4, 0, 8, 7, 3, 0, 7, 0, 6, 2, 2, 2, 2, 4, 8, 1, 5, 3, 8, 6, 2, 2, 7, 7, 8, 1], "us-east1": [2, 2, 4, 3, 1, 1, 1, 0, 2, 1, 0, 3, 2, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 8, 8, 7, 6, 5, 4, 1, 8, 1, 5, 4, 3, 7, 6, 4, 5, 4, 0, 8, 5, 2, 1, 4, 0, 3, 2, 2, 0, 0, 4, 8, 2, 0, 0, 7, 5, 5, 4, 5, 8, 8, 0], "us-west1": [0, 2, 7, 1, 0, 0, 0, 0, 1, 3, 2, 0, 0, 0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 4, 3, 1, 1, 0, 4, 2, 0, 1, 1, 0, 0, 4, 2, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 3, 2, 1, 0, 0, 2, 3, 0]}, "limit": 24, "regionColors": {"us-central1": "#0d6efd", "us-east1": "#fd7e14", "us-west1": "#28a745"}}, {"id": "gpuQuota_NVIDIA_L4_GPUS", "metric": "NVIDIA_L4_GPUS", "name": "L4", "regionData": {"europe-west1": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "us-central1": [1, 0, 3, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 0, 1, 1, 0, 0, 0, 1, 0, 2, 0, 2, 2, 1, 1, 0, 0, 1, 4, 0, 0, 1, 2, 0, 3, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 1, 0, 0, 4, 0, 2, 0], "us-east1": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "us-west1": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], "us-west4": [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0]}, "limit": 80, "regionColors": {"europe-west1": "#0d6efd", "us-central1": "#fd7e14", "us-east1": "#28a745", "us-west1": "#dc3545", "us-west4": "#6f42c1"}}];
+const gpuQuotaCharts = [{"id": "gpuQuota", "metric": "NVIDIA_T4_GPUS", "name": "T4", "regionData": {"us-central1": [0, 7, 2, 0, 1, 1, 1, 1, 2, 1, 0, 0, 0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 3, 2, 0, 0, 0, 0, 0, 0, 0, 1, 2, 8, 8, 6, 3, 1, 2, 2, 8, 1, 5, 2, 4, 7, 6, 5, 6, 4, 0, 8, 7, 3, 0, 7, 0, 6, 2, 2, 2, 2, 4, 8, 1, 5, 3, 8, 6, 2, 2, 7, 7, 8, 1, 7], "us-east1": [2, 4, 3, 1, 1, 1, 0, 2, 1, 0, 3, 2, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3, 8, 8, 7, 6, 5, 4, 1, 8, 1, 5, 4, 3, 7, 6, 4, 5, 4, 0, 8, 5, 2, 1, 4, 0, 3, 2, 2, 0, 0, 4, 8, 2, 0, 0, 7, 5, 5, 4, 5, 8, 8, 0, 6], "us-west1": [2, 7, 1, 0, 0, 0, 0, 1, 3, 2, 0, 0, 0, 0, 0, 0, 0, 5, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 3, 2, 4, 3, 1, 1, 0, 4, 2, 0, 1, 1, 0, 0, 4, 2, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 3, 2, 1, 0, 0, 2, 3, 0, 0]}, "limit": 24, "regionColors": {"us-central1": "#0d6efd", "us-east1": "#fd7e14", "us-west1": "#28a745"}}, {"id": "gpuQuota_NVIDIA_L4_GPUS", "metric": "NVIDIA_L4_GPUS", "name": "L4", "regionData": {"europe-west1": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "us-central1": [0, 3, 0, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 3, 0, 1, 1, 0, 0, 0, 1, 0, 2, 0, 2, 2, 1, 1, 0, 0, 1, 4, 0, 0, 1, 2, 0, 3, 0, 0, 0, 0, 1, 2, 0, 0, 0, 0, 1, 0, 0, 4, 0, 2, 0, 2], "us-east1": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 1, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "us-west1": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], "us-west4": [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0]}, "limit": 80, "regionColors": {"europe-west1": "#0d6efd", "us-central1": "#fd7e14", "us-east1": "#28a745", "us-west1": "#dc3545", "us-west4": "#6f42c1"}}];
 
-const hostedRunnerChart = {"cap": 60, "labels": ["ubuntu-22.04", "ubuntu-22.04-arm", "ubuntu-24.04", "ubuntu-24.04-arm", "ubuntu-latest", "macos-latest", "windows-11-vs2026-arm", "windows-2022", "windows-latest"], "label_series": {"ubuntu-22.04": [3, 9, 2, 0, 0, 1, 1, 1, 2, 2, 1, 2, 0, 0, 0, 0, 0, 3, 1, 0, 0, 4, 4, 1, 1, 3, 1, 0, 0, 0, 0, 0, 0, 13, 6, 9, 2, 2, 1, 0, 0, 3, 0, 6, 2, 13, 11, 11, 9, 3, 3, 7, 3, 1, 1, 0, 2, 0, 2, 1, 0, 4, 9, 11, 7, 11, 3, 6, 6, 4, 3, 14, 14, 5, 3, 2], "ubuntu-22.04-arm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "ubuntu-24.04": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 2, 2, 0, 0, 0, 1, 0, 0, 0, 3, 2, 0, 0], "ubuntu-24.04-arm": [2, 6, 1, 0, 0, 1, 0, 4, 2, 0, 4, 2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 4, 3, 0, 0, 3, 0, 0, 0, 0, 0, 4, 0, 12, 4, 2, 1, 1, 4, 1, 0, 1, 4, 5, 4, 9, 3, 5, 8, 0, 0, 4, 0, 0, 0, 5, 0, 0, 3, 0, 0, 2, 4, 4, 1, 4, 0, 2, 1, 0, 0, 7, 6, 1, 0, 1], "ubuntu-latest": [1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 3, 1, 1, 1, 4, 2, 1, 2, 1, 3, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 6, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1], "macos-latest": [3, 9, 8, 0, 0, 4, 2, 5, 5, 2, 6, 8, 0, 0, 0, 0, 0, 4, 0, 0, 0, 4, 3, 3, 1, 3, 2, 0, 0, 0, 0, 4, 0, 13, 14, 12, 9, 4, 8, 2, 4, 9, 4, 11, 8, 14, 10, 11, 12, 12, 4, 9, 4, 4, 0, 6, 6, 0, 5, 0, 0, 5, 7, 8, 9, 4, 6, 5, 10, 2, 0, 12, 15, 10, 11, 2], "windows-11-vs2026-arm": [3, 6, 7, 3, 2, 4, 3, 3, 4, 3, 4, 5, 1, 1, 0, 0, 0, 2, 1, 1, 0, 2, 2, 2, 1, 3, 2, 0, 0, 0, 0, 2, 0, 8, 7, 7, 6, 2, 3, 2, 1, 5, 3, 6, 6, 8, 9, 7, 10, 6, 2, 5, 4, 3, 1, 4, 3, 2, 3, 2, 0, 3, 5, 7, 6, 7, 2, 4, 6, 4, 3, 10, 11, 7, 5, 1], "windows-2022": [5, 5, 5, 2, 1, 1, 1, 3, 3, 2, 4, 3, 0, 0, 0, 0, 0, 2, 1, 1, 0, 2, 2, 1, 1, 3, 0, 0, 0, 0, 0, 2, 0, 5, 3, 8, 6, 2, 3, 1, 1, 4, 4, 3, 6, 8, 7, 5, 9, 5, 3, 5, 3, 2, 1, 2, 4, 1, 2, 2, 0, 1, 2, 3, 5, 1, 2, 2, 5, 4, 3, 3, 4, 8, 5, 0], "windows-latest": [1, 1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 1, 2, 2, 1, 1, 2, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0]}, "queued_series": [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 1, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0], "total_series": [18, 37, 25, 6, 4, 13, 9, 18, 17, 11, 22, 21, 2, 2, 1, 1, 1, 15, 4, 3, 1, 19, 15, 8, 5, 16, 8, 1, 1, 1, 4, 14, 1, 55, 37, 43, 25, 12, 20, 8, 7, 23, 17, 34, 27, 56, 45, 42, 51, 28, 14, 33, 16, 12, 4, 24, 18, 4, 18, 7, 1, 16, 28, 36, 32, 28, 14, 20, 31, 15, 10, 48, 55, 34, 25, 7], "palette": {"ubuntu-22.04": "#0d6efd", "ubuntu-22.04-arm": "#5599fd", "ubuntu-24.04": "#86b6fe", "ubuntu-24.04-arm": "#aaccfe", "ubuntu-latest": "#c9dffe", "macos-latest": "#6f42c1", "windows-11-vs2026-arm": "#28a745", "windows-2022": "#68c17c", "windows-latest": "#93d3a2"}};
+const hostedRunnerChart = {"cap": 60, "labels": ["ubuntu-22.04", "ubuntu-22.04-arm", "ubuntu-24.04", "ubuntu-24.04-arm", "ubuntu-latest", "macos-latest", "windows-11-vs2026-arm", "windows-2022", "windows-latest"], "label_series": {"ubuntu-22.04": [9, 2, 0, 0, 1, 1, 1, 2, 2, 1, 2, 0, 0, 0, 0, 0, 3, 1, 0, 0, 4, 4, 1, 1, 3, 1, 0, 0, 0, 0, 0, 0, 13, 6, 9, 2, 2, 1, 0, 0, 3, 0, 6, 2, 13, 11, 11, 9, 3, 3, 7, 3, 1, 1, 0, 2, 0, 2, 1, 0, 4, 9, 11, 7, 11, 3, 6, 6, 4, 3, 14, 14, 5, 3, 2, 7], "ubuntu-22.04-arm": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "ubuntu-24.04": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 3, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 1, 0, 0, 0, 0, 2, 2, 0, 0, 0, 1, 0, 0, 0, 3, 2, 0, 0, 2], "ubuntu-24.04-arm": [6, 1, 0, 0, 1, 0, 4, 2, 0, 4, 2, 0, 0, 0, 0, 0, 2, 0, 0, 0, 4, 3, 0, 0, 3, 0, 0, 0, 0, 0, 4, 0, 12, 4, 2, 1, 1, 4, 1, 0, 1, 4, 5, 4, 9, 3, 5, 8, 0, 0, 4, 0, 0, 0, 5, 0, 0, 3, 0, 0, 2, 4, 4, 1, 4, 0, 2, 1, 0, 0, 7, 6, 1, 0, 1, 2], "ubuntu-latest": [1, 1, 1, 1, 1, 2, 2, 1, 1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 3, 1, 1, 1, 4, 2, 1, 2, 1, 3, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 6, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 3], "macos-latest": [9, 8, 0, 0, 4, 2, 5, 5, 2, 6, 8, 0, 0, 0, 0, 0, 4, 0, 0, 0, 4, 3, 3, 1, 3, 2, 0, 0, 0, 0, 4, 0, 13, 14, 12, 9, 4, 8, 2, 4, 9, 4, 11, 8, 14, 10, 11, 12, 12, 4, 9, 4, 4, 0, 6, 6, 0, 5, 0, 0, 5, 7, 8, 9, 4, 6, 5, 10, 2, 0, 12, 15, 10, 11, 2, 9], "windows-11-vs2026-arm": [6, 7, 3, 2, 4, 3, 3, 4, 3, 4, 5, 1, 1, 0, 0, 0, 2, 1, 1, 0, 2, 2, 2, 1, 3, 2, 0, 0, 0, 0, 2, 0, 8, 7, 7, 6, 2, 3, 2, 1, 5, 3, 6, 6, 8, 9, 7, 10, 6, 2, 5, 4, 3, 1, 4, 3, 2, 3, 2, 0, 3, 5, 7, 6, 7, 2, 4, 6, 4, 3, 10, 11, 7, 5, 1, 5], "windows-2022": [5, 5, 2, 1, 1, 1, 3, 3, 2, 4, 3, 0, 0, 0, 0, 0, 2, 1, 1, 0, 2, 2, 1, 1, 3, 0, 0, 0, 0, 0, 2, 0, 5, 3, 8, 6, 2, 3, 1, 1, 4, 4, 3, 6, 8, 7, 5, 9, 5, 3, 5, 3, 2, 1, 2, 4, 1, 2, 2, 0, 1, 2, 3, 5, 1, 2, 2, 5, 4, 3, 3, 4, 8, 5, 0, 5], "windows-latest": [1, 1, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 0, 0, 0, 1, 0, 0, 0, 0, 0, 2, 1, 2, 2, 1, 1, 2, 1, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 0]}, "queued_series": [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12, 0, 5, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0, 1, 12, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4, 0, 0, 0, 0], "total_series": [37, 25, 6, 4, 13, 9, 18, 17, 11, 22, 21, 2, 2, 1, 1, 1, 15, 4, 3, 1, 19, 15, 8, 5, 16, 8, 1, 1, 1, 4, 14, 1, 55, 37, 43, 25, 12, 20, 8, 7, 23, 17, 34, 27, 56, 45, 42, 51, 28, 14, 33, 16, 12, 4, 24, 18, 4, 18, 7, 1, 16, 28, 36, 32, 28, 14, 20, 31, 15, 10, 48, 55, 34, 25, 7, 33], "palette": {"ubuntu-22.04": "#0d6efd", "ubuntu-22.04-arm": "#5599fd", "ubuntu-24.04": "#86b6fe", "ubuntu-24.04-arm": "#aaccfe", "ubuntu-latest": "#c9dffe", "macos-latest": "#6f42c1", "windows-11-vs2026-arm": "#28a745", "windows-2022": "#68c17c", "windows-latest": "#93d3a2"}};
 
-const mqSuccessData = [6, 6, 6, 6, 6, 8, 8, 8, 9, 9, 9, 10, 10, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 9, 9, 8, 8, 8, 8, 8, 8, 7, 7, 6, 7, 8, 9, 10, 10, 11, 11, 11, 13, 13, 13, 15, 15, 15, 15, 17, 17, 18, 19, 19, 20, 20, 20, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 22];
-const mqFailureData = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1];
+const mqSuccessData = [6, 6, 6, 6, 8, 8, 8, 9, 9, 9, 10, 10, 9, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 9, 9, 8, 8, 8, 8, 8, 8, 7, 7, 6, 7, 8, 9, 10, 10, 11, 11, 11, 13, 13, 13, 15, 15, 15, 15, 17, 17, 18, 19, 19, 20, 20, 20, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 22, 22];
+const mqFailureData = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1];
 const hasMqSnapshots = true;
 
 const runnerColors = {"Linux GPU (GCP)": "#0d6efd", "Linux SM80Plus GPU (GCP)": "#6f42c1", "Windows Build (GCP)": "#fd7e14", "Windows GPU (GCP)": "#28a745"};
@@ -745,22 +752,39 @@ buildCharts(24);
 
 
 <h2>Self-Hosted Runner Status</h2>
-<h3>Linux GPU (GCP) (0/0 busy)</h3>
-<p style="color:#6c757d">No runners online (auto-scaling group scales to zero when idle).</p>
-<h3>Linux SM80Plus GPU (GCP) (0/0 busy)</h3>
-<p style="color:#6c757d">No runners online (auto-scaling group scales to zero when idle).</p>
-<h3>Windows Build (GCP) (1/1 busy)</h3>
+<h3>Linux GPU (GCP) (3/3 busy)</h3>
 <table><tr><th>Runner</th><th>Status</th><th>Current Job</th></tr>
-<tr><td>win-build-d3219d8d</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49536660452/job/152514859160" target="_blank" rel="noopener noreferrer">build-windows-debug-cl-x86_64 / build (master)</a></td></tr>
+<tr><td>linux-test-2cfa86d1</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152534911222" target="_blank" rel="noopener noreferrer">test-linux-debug-gcc-x86_64-t4 / test-slang (array-list)</a></td></tr>
+<tr><td>linux-test-ebc1cb74</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152536096107" target="_blank" rel="noopener noreferrer">test-linux-release-gcc-x86_64-t4 / test-slang (array-list)</a></td></tr>
+<tr><td>linux-test-eda49463</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152534911266" target="_blank" rel="noopener noreferrer">test-linux-debug-gcc-x86_64-rhi / test-slang-rhi (array-list)</a></td></tr>
 </table>
-<h3>Windows GPU (GCP) (0/0 busy)</h3>
+<h3>Linux SM80Plus GPU (GCP) (4/4 busy)</h3>
+<table><tr><th>Runner</th><th>Status</th><th>Current Job</th></tr>
+<tr><td>linux-sm80plus-3260dd81</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152536095915" target="_blank" rel="noopener noreferrer">test-linux-release-gcc-x86_64-sm80 / test-slang (array-list)</a></td></tr>
+<tr><td>linux-sm80plus-49241be3</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538886738/job/152532993215" target="_blank" rel="noopener noreferrer">test-linux-debug-gcc-x86_64-sm80 / test-slang (collections-debug-checks)</a></td></tr>
+<tr><td>linux-sm80plus-b3cb55f3</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152534911278" target="_blank" rel="noopener noreferrer">test-linux-debug-gcc-x86_64-sm80 / test-slang (array-list)</a></td></tr>
+<tr><td>linux-sm80plus-e2f9a2df</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538883925/job/152530116816" target="_blank" rel="noopener noreferrer">test-linux-debug-gcc-x86_64-sm80 / test-slang (dictionary)</a></td></tr>
+</table>
+<h3>Windows Build (GCP) (0/0 busy)</h3>
 <p style="color:#6c757d">No runners online (auto-scaling group scales to zero when idle).</p>
+<h3>Windows GPU (GCP) (9/9 busy)</h3>
+<table><tr><th>Runner</th><th>Status</th><th>Current Job</th></tr>
+<tr><td>win-test-1dde49a4</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538883925/job/152532850863" target="_blank" rel="noopener noreferrer">test-windows-debug-cl-x86_64-rhi / test-slang-rhi (dictionary)</a></td></tr>
+<tr><td>win-test-217a2a9f</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152530545578" target="_blank" rel="noopener noreferrer">test-windows-release-cl-x86_64-rhi / test-slang-rhi (array-list)</a></td></tr>
+<tr><td>win-test-45c415a5</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152533127563" target="_blank" rel="noopener noreferrer">test-windows-debug-cl-x86_64-t4 / test-slang (array-list)</a></td></tr>
+<tr><td>win-test-7c325381</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538883925/job/152532850991" target="_blank" rel="noopener noreferrer">test-windows-debug-cl-x86_64-t4 / test-slang (dictionary)</a></td></tr>
+<tr><td>win-test-7f503997</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538886738/job/152529663219" target="_blank" rel="noopener noreferrer">test-windows-release-cl-x86_64-rhi / test-slang-rhi (collections-debug-checks)</a></td></tr>
+<tr><td>win-test-89977e2b</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152533127606" target="_blank" rel="noopener noreferrer">test-windows-debug-cl-x86_64-rhi / test-slang-rhi (array-list)</a></td></tr>
+<tr><td>win-test-da6c569a</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538886738/job/152533214370" target="_blank" rel="noopener noreferrer">test-windows-debug-cl-x86_64-rhi / test-slang-rhi (collections-debug-checks)</a></td></tr>
+<tr><td>win-test-eb047cf5</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538883925/job/152529588926" target="_blank" rel="noopener noreferrer">test-windows-release-cl-x86_64-rhi / test-slang-rhi (dictionary)</a></td></tr>
+<tr><td>win-test-ef934d62</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538886738/job/152533214456" target="_blank" rel="noopener noreferrer">test-windows-debug-cl-x86_64-t4 / test-slang (collections-debug-checks)</a></td></tr>
+</table>
 
 <h3>Other Runners</h3>
 <table><tr><th>Runner</th><th>Group</th><th>Status</th><th>Current Job</th></tr>
-<tr><td>SLANGWIN10X64-1</td><td>Windows</td><td><span style="color:#28a745">IDLE</span></td><td></td></tr>
-<tr><td>SLANGWIN4</td><td>Windows</td><td><span style="color:#28a745">IDLE</span></td><td></td></tr>
-<tr><td>SLANGWIN5</td><td>Windows</td><td><span style="color:#28a745">IDLE</span></td><td></td></tr>
+<tr><td>SLANGWIN10X64-1</td><td>Windows</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538883925/job/152529588844" target="_blank" rel="noopener noreferrer">test-compile-regression / Test (Compile Regression) (dictionary)</a></td></tr>
+<tr><td>SLANGWIN4</td><td>Windows</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538887839/job/152530545497" target="_blank" rel="noopener noreferrer">test-compile-regression / Test (Compile Regression) (array-list)</a></td></tr>
+<tr><td>SLANGWIN5</td><td>Windows</td><td><span style="color:#0d6efd">BUSY</span></td><td><a href="https://github.com/shader-slang/slang/actions/runs/49538886738/job/152529663493" target="_blank" rel="noopener noreferrer">test-compile-regression / Test (Compile Regression) (collections-debug-checks)</a></td></tr>
 </table>
 
 
@@ -768,7 +792,6 @@ buildCharts(24);
 <table><tr><th>Branch</th><th>Actor</th><th>Time</th></tr>
 <tr><td><a href="https://github.com/shader-slang/slang/actions/runs/49511237555" target="_blank" rel="noopener noreferrer">fix/hlsl-file-static-zero</a></td><td>pdeayton-nv</td><td>2026-12-15 11:02</td></tr>
 <tr><td><a href="https://github.com/shader-slang/slang/actions/runs/49505574134" target="_blank" rel="noopener noreferrer">array-list</a></td><td>csyonghe</td><td>2026-12-15 10:28</td></tr>
-<tr><td><a href="https://github.com/shader-slang/slang/actions/runs/49498402227" target="_blank" rel="noopener noreferrer">runtime-array-object</a></td><td>csyonghe</td><td>2026-12-15 09:41</td></tr>
 <tr><td><a href="https://github.com/shader-slang/slang/actions/runs/49480418822" target="_blank" rel="noopener noreferrer">parser-syntax-decl-keywords</a></td><td>csyonghe</td><td>2026-12-15 11:44</td></tr>
 </table>
 
