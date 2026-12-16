@@ -1,7 +1,7 @@
 # Slang test coverage tracker
 
-Run: [49729044822](https://github.com/shader-slang/slang/actions/runs/49729044822) · 2026-12-16T05:45:30Z · success
-Tested merge commit: `6f7b313fae21d951dfcb8b451a44a9041aa49a95`. PR head: `6f7b313fae21d951dfcb8b451a44a9041aa49a95`.
+Run: [49886445081](https://github.com/shader-slang/slang/actions/runs/49886445081) · 2026-12-16T19:36:28Z · success
+Tested merge commit: `ad82d933cc872b5f7a5acab30674d2bf99008dca`. PR head: `ad82d933cc872b5f7a5acab30674d2bf99008dca`.
 
 **5,653 active test files**, **10,613 active directives**, **22,953 distinct expanded cases observed** across 16 standard CI test jobs.
 Another 343 files have only disabled directives or TEST_IGNORE_FILE; 622 disabled directives in the inventory.
