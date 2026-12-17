@@ -1088,7 +1088,14 @@ tests/byte-code/interpreter-string-result-type.slang,1,0,False,True,True,linux;m
 tests/byte-code/printf-string-literal.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/byte-code/target-defined-array-size-diagnostic.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/byte-code/target-defined-int-ops.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/collections/array-list-pointer-append.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/collections/array-list-pointer-assign.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/collections/array-list-pointer.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/collections/array-list-recursive.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/collections/array-list.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/collections/experimental-feature-required.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/collections/static-const-container.slang,2,0,False,True,True,linux;macos;windows,No render API,2
+tests/collections/unsupported-target.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/compute/array-existential-parameter.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;metal,5
 tests/compute/array-param.slang,5,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,13
 tests/compute/assoctype-complex.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
@@ -1501,6 +1508,7 @@ tests/cpu-program/class-field-write-through-immutable-handle.slang,1,0,False,Tru
 tests/cpu-program/class-interface-field.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/class-new-expression-postfix.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/class-new-single-arg.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/cpu-program/class-ref-accessor.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/class-reference-counting-import.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/class-reference-counting-ir.slang,8,0,False,True,True,linux;macos;windows,No render API,8
 tests/cpu-program/class-reference-counting.slang,1,0,False,True,True,linux;macos;windows,cpu,1
@@ -1536,6 +1544,7 @@ tests/cpu-program/runtime-array-object-negative-count.slang,1,0,False,True,True,
 tests/cpu-program/runtime-array-object-no-class.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/runtime-array-object-pointer.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/runtime-array-object-size-overflow.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/cpu-program/runtime-array-object-take.slang,3,0,False,True,True,linux;macos;windows,No render API;cpu,3
 tests/cpu-program/runtime-array-object-unique.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/runtime-array-object.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/cpu-program/static-const-initializer-calls-function.slang,1,0,False,True,True,linux;macos;windows,cpu,1
@@ -2440,6 +2449,7 @@ tests/diagnostics/uninitialized-variable-name-in-error-message.slang,1,0,False,T
 tests/diagnostics/unreachable-code.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/unrecognized-glsl-layout-modifiers.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/unresolved-symbol.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/diagnostics/unsized-buffer-descriptor-handle.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/unsized-structured-buffer-converted-index.slang,4,0,False,True,True,linux;macos;windows,No render API,4
 tests/diagnostics/unsized.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/unsupported-target-intrinsic-metal.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -4421,6 +4431,10 @@ tests/language-feature/pointer/struct-copy-physical-storage-buffer.slang,1,0,Fal
 tests/language-feature/properties/property-decl.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/properties/property-in-interface.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/properties/property-syntax.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/properties/ref-accessor-body-compute.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu,2
+tests/language-feature/properties/ref-accessor-body.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/properties/ref-accessor-return-errors.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/properties/ref-accessor-return-without-address.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/rayquery/rayquery-lss-intrinsics.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/language-feature/resource-specialization-nested-specialization.slang,2,0,False,True,True,linux;windows,No render API,2
 tests/language-feature/resource-specialization-struct-out.slang,1,0,False,True,True,linux;windows,No render API,1
@@ -4567,6 +4581,7 @@ tests/language-feature/types/vector-invalid-swizzle.slang,1,0,False,True,True,li
 tests/language-feature/unsized-array.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/unsized-buffers/conversions.slang,15,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;llvm;metal;vk;wgpu,15
 tests/language-feature/unsized-buffers/defer-struct-load.slang,3,0,False,True,True,linux;macos;windows,No render API,3
+tests/language-feature/unsized-buffers/descriptor-heap.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/language-feature/unsized-buffers/element-layout.slang,10,0,False,True,True,linux;macos;windows,No render API;metal;wgpu,10
 tests/language-feature/unsized-buffers/generic-layout.slang,14,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;llvm;metal;vk;wgpu,14
 tests/language-feature/unsized-buffers/invalid-conversions.slang,3,0,False,True,True,linux;macos;windows,No render API,3
