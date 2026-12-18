@@ -745,6 +745,7 @@ tests/bugs/gh-14822-embedded-nul-comment.slang,1,0,False,True,True,linux;macos;w
 tests/bugs/gh-14822-embedded-nul-literal.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/bugs/gh-14822-embedded-nul.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/bugs/gh-14833-big-uint64-to-float.slang,1,0,False,True,True,linux;macos;windows,cpu;vk,2
+tests/bugs/gh-15280.slang,1,0,False,True,True,linux;windows,cuda;dx12;glsl;vk,9
 tests/bugs/gh-171.slang,1,0,False,True,True,windows,No render API,1
 tests/bugs/gh-172.slang,1,0,False,True,True,windows,No render API,1
 tests/bugs/gh-1990.slang,3,0,False,True,True,linux;windows,dx11;dx12;vk,3
@@ -1088,6 +1089,7 @@ tests/byte-code/interpreter-string-result-type.slang,1,0,False,True,True,linux;m
 tests/byte-code/printf-string-literal.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/byte-code/target-defined-array-size-diagnostic.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/byte-code/target-defined-int-ops.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/collections/array-list-for-in.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/collections/array-list-pointer-append.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/collections/array-list-pointer-assign.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/collections/array-list-pointer.slang,1,0,False,True,True,linux;macos;windows,cpu,1
@@ -1699,6 +1701,7 @@ tests/cuda/texture-load-offset.slang,1,0,False,True,True,linux;macos;windows,No 
 tests/cuda/texture-load-three-component-values.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;metal;vk;wgpu,8
 tests/cuda/texture-load-three-component.slang,1,0,False,True,True,linux;windows,No render API,1
 tests/cuda/texture2d-supported-on-cuda.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/cuda/texture2dms-load-unsupported-on-cpp.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/cuda/texture2dms-unsupported-on-cuda.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/cuda/vector-dot-signed-zero.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/cuda/vector-dot-unroll.slang,4,0,False,True,True,linux;macos;windows,No render API,4
@@ -2014,6 +2017,8 @@ tests/diagnostics/float-literal-bad-suffixes.slang,1,0,False,True,True,linux;mac
 tests/diagnostics/float-literal-overflow.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/float-literal.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/float-to-int-cast-diagnostics.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/diagnostics/for-in-errors.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/diagnostics/for-in-language-version.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/diagnostics/for-loop-trip-count-types.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/for-loop-warning.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/force-no-diff-this.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -3832,6 +3837,11 @@ tests/language-feature/effective-this-param-header-lookup.slang,1,0,False,True,T
 tests/language-feature/effective-this-param-info.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/effective-this-param-specialization.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/language-feature/empty-struct-method.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-feature/enumerable/for-in-array-no-copy.slang,3,0,False,True,True,linux;macos;windows,No render API,3
+tests/language-feature/enumerable/for-in-conformance.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/language-feature/enumerable/for-in-continue-break.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;vk;wgpu,8
+tests/language-feature/enumerable/for-in-dynamic.slang,1,0,False,True,True,linux;macos;windows,cpu,1
+tests/language-feature/enumerable/for-in.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/enums/anonymous-enum.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/enums/enum-array-indexing.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/enums/enum-bit-ops.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
@@ -4532,6 +4542,7 @@ tests/language-feature/tuple/tuple-expand.slang,1,0,False,True,True,linux;macos;
 tests/language-feature/tuple/tuple-parameter.slang,2,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;metal;vk;wgpu,10
 tests/language-feature/tuple/tuple-syntax.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/tuple/tuple-zero-sized.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
+tests/language-feature/type-predicates/floating-point-predicates.slang,1,0,False,True,True,linux;macos;windows,cpu,1
 tests/language-feature/types/as-is-generic.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/types/bad-declaration-placement-1.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/types/bad-declaration-placement-2.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -4638,6 +4649,7 @@ tests/language-server/ctor-signature.slang,1,0,False,True,True,linux;macos;windo
 tests/language-server/default-values.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-server/empty-include-crash.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-server/existential-decl-path.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/language-server/for-in-hover.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-server/for-loop-declaration-order.hlsl,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-server/gen-val-param.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-server/generic-func-type-arg.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -4995,6 +5007,7 @@ tests/optimization/buffer-load-defer-aliasing-1.slang,1,0,False,True,True,linux;
 tests/optimization/buffer-load-defer-aliasing-2.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/optimization/buffer-load-defer-aliasing.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/optimization/buffer-load-defer-bindless.slang,2,0,False,True,True,linux;macos;windows,No render API,2
+tests/optimization/buffer-load-defer-debug-info.slang,4,0,False,True,True,linux;macos;windows,No render API;cpu;vk,5
 tests/optimization/buffer-load-defer-ptr.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/optimization/buffer-load-defer-user-pointer.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/optimization/buffer-load-defer.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -5086,6 +5099,7 @@ tests/preprocessor/include-search-path.slang,3,0,False,True,True,linux;macos;win
 tests/preprocessor/include.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/preprocessor/line-macro.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/preprocessor/line.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/preprocessor/macro-argument-end-location.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/preprocessor/macro-define-struct.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/preprocessor/macros/macro-parens-from-expansion.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/preprocessor/macros/variadic-macro.slang,1,0,False,True,True,linux;macos;windows,No render API,1
