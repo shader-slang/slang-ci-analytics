@@ -1,19 +1,19 @@
 # Slang test coverage tracker
 
-Run: [50231801439](https://github.com/shader-slang/slang/actions/runs/50231801439) · 2026-12-18T05:22:58Z · success
-Tested merge commit: `b657bfa7263315a1e9da6777027cfa59f603987e`. PR head: `b657bfa7263315a1e9da6777027cfa59f603987e`.
+Run: [50429541634](https://github.com/shader-slang/slang/actions/runs/50429541634) · 2026-12-19T02:06:58Z · success
+Tested merge commit: `7e77f5d1bd5ea6798adf34929bf3670a85471fea`. PR head: `7e77f5d1bd5ea6798adf34929bf3670a85471fea`.
 
-**5,700 active test files**, **10,689 active directives**, **23,053 distinct expanded cases observed** across 16 standard CI test jobs.
+**5,713 active test files**, **10,706 active directives**, **23,070 distinct expanded cases observed** across 16 standard CI test jobs.
 Another 343 files have only disabled directives or TEST_IGNORE_FILE; 622 disabled directives in the inventory.
 
 ## Test execution by operating system
 
 | OS | Executed cases / reported cases | Case coverage |
 |---|---:|---:|
-| linux | 16,129 / 23,053 | 69.96% |
-| windows | 20,131 / 23,053 | 87.32% |
-| macos | 11,783 / 23,053 | 51.11% |
-| ALL | 22,139 / 23,053 | 96.04% |
+| linux | 16,146 / 23,070 | 69.99% |
+| windows | 20,148 / 23,070 | 87.33% |
+| macos | 11,800 / 23,070 | 51.15% |
+| ALL | 22,156 / 23,070 | 96.04% |
 
 ## Render API execution coverage
 
@@ -21,8 +21,8 @@ Cell = distinct executed cases / cases with that render API or path observed any
 
 | Render API / path | Observed cases | Linux | Windows | macOS | Any OS |
 |---|---:|---:|---:|---:|---:|
-| No render API | 7,778 | 7,372 (94.78%) | 7,465 (95.98%) | 7,063 (90.81%) | 7,493 (96.34%) |
-| cpu | 1,809 | 1,696 (93.75%) | 1,696 (93.75%) | 1,696 (93.75%) | 1,696 (93.75%) |
+| No render API | 7,790 | 7,384 (94.79%) | 7,477 (95.98%) | 7,075 (90.82%) | 7,505 (96.34%) |
+| cpu | 1,814 | 1,701 (93.77%) | 1,701 (93.77%) | 1,701 (93.77%) | 1,701 (93.77%) |
 | cuda | 2,068 | 1,990 (96.23%) | 1,801 (87.09%) | 0 (0.0%) | 1,991 (96.28%) |
 | dx11 | 1,393 | 0 (0.0%) | 1,350 (96.91%) | 0 (0.0%) | 1,350 (96.91%) |
 | dx12 | 1,686 | 0 (0.0%) | 1,592 (94.42%) | 0 (0.0%) | 1,592 (94.42%) |
