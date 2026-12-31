@@ -1,19 +1,19 @@
 # Slang test coverage tracker
 
-Run: [50429541634](https://github.com/shader-slang/slang/actions/runs/50429541634) · 2026-12-19T02:06:58Z · success
-Tested merge commit: `7e77f5d1bd5ea6798adf34929bf3670a85471fea`. PR head: `7e77f5d1bd5ea6798adf34929bf3670a85471fea`.
+Run: [52938318489](https://github.com/shader-slang/slang/actions/runs/52938318489) · 2026-12-31T09:18:14Z · success
+Tested merge commit: `7175ab88ca94053f8d7d7f1cb76eaa12872c3ac8`. PR head: `7175ab88ca94053f8d7d7f1cb76eaa12872c3ac8`.
 
-**5,713 active test files**, **10,706 active directives**, **23,070 distinct expanded cases observed** across 16 standard CI test jobs.
+**5,722 active test files**, **10,725 active directives**, **23,089 distinct expanded cases observed** across 16 standard CI test jobs.
 Another 343 files have only disabled directives or TEST_IGNORE_FILE; 622 disabled directives in the inventory.
 
 ## Test execution by operating system
 
 | OS | Executed cases / reported cases | Case coverage |
 |---|---:|---:|
-| linux | 16,146 / 23,070 | 69.99% |
-| windows | 20,148 / 23,070 | 87.33% |
-| macos | 11,800 / 23,070 | 51.15% |
-| ALL | 22,156 / 23,070 | 96.04% |
+| linux | 16,164 / 23,089 | 70.01% |
+| windows | 20,166 / 23,089 | 87.34% |
+| macos | 11,819 / 23,089 | 51.19% |
+| ALL | 22,175 / 23,089 | 96.04% |
 
 ## Render API execution coverage
 
@@ -21,7 +21,7 @@ Cell = distinct executed cases / cases with that render API or path observed any
 
 | Render API / path | Observed cases | Linux | Windows | macOS | Any OS |
 |---|---:|---:|---:|---:|---:|
-| No render API | 7,790 | 7,384 (94.79%) | 7,477 (95.98%) | 7,075 (90.82%) | 7,505 (96.34%) |
+| No render API | 7,809 | 7,402 (94.79%) | 7,495 (95.98%) | 7,094 (90.84%) | 7,524 (96.35%) |
 | cpu | 1,814 | 1,701 (93.77%) | 1,701 (93.77%) | 1,701 (93.77%) | 1,701 (93.77%) |
 | cuda | 2,068 | 1,990 (96.23%) | 1,801 (87.09%) | 0 (0.0%) | 1,991 (96.28%) |
 | dx11 | 1,393 | 0 (0.0%) | 1,350 (96.91%) | 0 (0.0%) | 1,350 (96.91%) |

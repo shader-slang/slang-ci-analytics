@@ -1969,6 +1969,7 @@ tests/diagnostics/entry-point-generic.slang,2,0,False,True,True,linux;macos;wind
 tests/diagnostics/entry-point-invalid-varying-coopmat.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/diagnostics/entry-point-invalid-varying-directions.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/diagnostics/entry-point-invalid-varying-mesh-stream.slang,2,0,False,True,True,linux;macos;windows,No render API,2
+tests/diagnostics/entry-point-invalid-varying-pointer.slang,6,0,False,True,True,linux;macos;windows,No render API,6
 tests/diagnostics/entry-point-invalid-varying-return.slang,5,0,False,True,True,linux;macos;windows,No render API,5
 tests/diagnostics/entry-point-invalid-varying-struct.slang,5,0,False,True,True,linux;macos;windows,No render API,5
 tests/diagnostics/entry-point-invalid-varying-types.slang,5,0,False,True,True,linux;macos;windows,No render API,5
@@ -3762,6 +3763,7 @@ tests/language-feature/dynamic-dispatch/impl-ptr-scalar-field.slang,1,0,False,Tr
 tests/language-feature/dynamic-dispatch/imported-com-interface-lib.slang,0,0,True,False,False,,,0
 tests/language-feature/dynamic-dispatch/imported-com-interface.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/language-feature/dynamic-dispatch/inout.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
+tests/language-feature/dynamic-dispatch/interface-behind-varying-pointer.slang,4,0,False,True,True,linux;macos;windows,No render API,4
 tests/language-feature/dynamic-dispatch/interface-extension-1.slang,1,0,False,True,True,linux;macos;windows,cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,9
 tests/language-feature/dynamic-dispatch/interface-extension-diagnose.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/language-feature/dynamic-dispatch/interface-field-in-implementation.slang,0,1,False,False,False,,,1
@@ -4855,6 +4857,7 @@ tests/metal/pointer-no-lowering-groupshared.slang,1,0,False,True,True,linux;maco
 tests/metal/pointer-no-lowering-local.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/printf.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/ray-query-intrinsics.slang,2,0,False,True,True,linux;macos;windows,No render API,2
+tests/metal/ray-query-procedural-non-opaque.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/metal/read-write-texture-fence-1.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/read-write-texture-fence-2.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/read-write-texture-fence-3.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -4902,6 +4905,7 @@ tests/metal/threadgroup-size.slang,2,0,False,True,True,linux;macos;windows,No re
 tests/metal/uniform-combined-sampler-array-binding.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/uniform-resource-array-binding.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/uniform-unsized-resource-array-unbound.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/metal/varying-pointer-semantic.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/metal/vector-argument-buffer-layout.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
 tests/metal/vector-get-element-ptr.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
 tests/metal/vector-storage-packed-layout.slang,2,0,False,True,True,linux;macos;windows,No render API,2
@@ -5298,6 +5302,9 @@ tests/reflection/ptr/ptr-global.slang,1,0,False,True,True,linux;macos;windows,No
 tests/reflection/ptr/ptr-revisit.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/reflection/ptr/ptr-self-reference.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/reflection/ptr/ptr-struct.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/reflection/ptr/ptr-varying-global-type-param.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/reflection/ptr/ptr-varying-self-reference.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/reflection/ptr/ptr-varying-semantics.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/reflection/reflect-imported-code.hlsl,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/reflection/reflect-imported-code.slang,0,0,True,False,False,,,0
 tests/reflection/reflect-static.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -5684,6 +5691,7 @@ tests/spirv/post-depth-coverage.slang,5,0,False,True,True,linux;macos;windows,No
 tests/spirv/precise-output-nocontraction.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/spirv/precise-qualifier-nocontraction.slang,3,0,False,True,True,linux;macos;windows,No render API,3
 tests/spirv/preserve-param.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/spirv/preserve-params-forward-pointer.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/preserve-phi-types.slang,4,0,False,True,True,linux;macos;windows,No render API,4
 tests/spirv/primitive-id-2.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/primitive-id.slang,1,0,False,True,True,linux;macos;windows,No render API,1
@@ -5846,6 +5854,7 @@ tests/spirv/unsized-buffer-selection.slang,9,0,False,True,True,linux;macos;windo
 tests/spirv/variable-pointer.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;glsl;llvm;metal;vk,7
 tests/spirv/variable-pointers-function-storage-call-arg.slang,3,0,False,True,True,linux;macos;windows,No render API;vk,3
 tests/spirv/varying-out-index.slang,1,0,False,True,True,linux;macos;windows,No render API,1
+tests/spirv/varying-pointer-self-reference.slang,2,0,False,True,True,linux;macos;windows,No render API,2
 tests/spirv/vector-member-atomic.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/vector-self-divide-fold-size.slang,1,0,False,True,True,linux;macos;windows,No render API,1
 tests/spirv/vector-times-scalar.slang,2,0,False,True,True,linux;macos;windows,No render API;cpu;cuda;dx11;dx12;glsl;llvm;metal;vk;wgpu,10
