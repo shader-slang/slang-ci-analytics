@@ -1,19 +1,19 @@
 # Slang test coverage tracker
 
-Run: [53102129115](https://github.com/shader-slang/slang/actions/runs/53102129115) · 2027-01-01T06:42:10Z · success
-Tested merge commit: `8fd8977fa418722d492879021fa120bc8205c3fc`. PR head: `8fd8977fa418722d492879021fa120bc8205c3fc`.
+Run: [53250805884](https://github.com/shader-slang/slang/actions/runs/53250805884) · 2027-01-02T04:54:20Z · success
+Tested merge commit: `3fc19e0813231ba6c097f408a96a4703f6366420`. PR head: `3fc19e0813231ba6c097f408a96a4703f6366420`.
 
-**5,728 active test files**, **10,736 active directives**, **23,116 distinct expanded cases observed** across 16 standard CI test jobs.
+**5,737 active test files**, **10,770 active directives**, **23,151 distinct expanded cases observed** across 16 standard CI test jobs.
 Another 343 files have only disabled directives or TEST_IGNORE_FILE; 622 disabled directives in the inventory.
 
 ## Test execution by operating system
 
 | OS | Executed cases / reported cases | Case coverage |
 |---|---:|---:|
-| linux | 16,191 / 23,116 | 70.04% |
-| windows | 20,193 / 23,116 | 87.36% |
-| macos | 11,846 / 23,116 | 51.25% |
-| ALL | 22,202 / 23,116 | 96.05% |
+| linux | 16,226 / 23,151 | 70.09% |
+| windows | 20,228 / 23,151 | 87.37% |
+| macos | 11,881 / 23,151 | 51.32% |
+| ALL | 22,237 / 23,151 | 96.05% |
 
 ## Render API execution coverage
 
@@ -21,13 +21,13 @@ Cell = distinct executed cases / cases with that render API or path observed any
 
 | Render API / path | Observed cases | Linux | Windows | macOS | Any OS |
 |---|---:|---:|---:|---:|---:|
-| No render API | 7,810 | 7,403 (94.79%) | 7,496 (95.98%) | 7,095 (90.85%) | 7,525 (96.35%) |
-| cpu | 1,819 | 1,706 (93.79%) | 1,706 (93.79%) | 1,706 (93.79%) | 1,706 (93.79%) |
+| No render API | 7,842 | 7,435 (94.81%) | 7,528 (96.0%) | 7,127 (90.88%) | 7,557 (96.37%) |
+| cpu | 1,820 | 1,707 (93.79%) | 1,707 (93.79%) | 1,707 (93.79%) | 1,707 (93.79%) |
 | cuda | 2,068 | 1,990 (96.23%) | 1,801 (87.09%) | 0 (0.0%) | 1,991 (96.28%) |
 | dx11 | 1,393 | 0 (0.0%) | 1,350 (96.91%) | 0 (0.0%) | 1,350 (96.91%) |
 | dx12 | 1,686 | 0 (0.0%) | 1,592 (94.42%) | 0 (0.0%) | 1,592 (94.42%) |
 | glsl | 1,610 | 1,608 (99.88%) | 1,607 (99.81%) | 0 (0.0%) | 1,608 (99.88%) |
-| llvm | 1,529 | 1,443 (94.38%) | 1,443 (94.38%) | 1,443 (94.38%) | 1,443 (94.38%) |
+| llvm | 1,531 | 1,445 (94.38%) | 1,445 (94.38%) | 1,445 (94.38%) | 1,445 (94.38%) |
 | metal | 1,660 | 0 (0.0%) | 0 (0.0%) | 1,598 (96.27%) | 1,598 (96.27%) |
 | mtl | 13 | 0 (0.0%) | 0 (0.0%) | 4 (30.77%) | 4 (30.77%) |
 | vk | 2,135 | 2,041 (95.6%) | 1,857 (86.98%) | 0 (0.0%) | 2,044 (95.74%) |
